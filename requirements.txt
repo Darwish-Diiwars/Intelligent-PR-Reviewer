@@ -1,0 +1,12 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+requests>=2.31
+scikit-learn>=1.4
+numpy>=1.26
+pandas>=2.1
+python-dotenv>=1.0
+streamlit>=1.33
+langgraph>=0.2        # optional: only for the multi-agent bonus (USE_LANGGRAPH=1)
+httpx>=0.27           # for the API test
+pytest>=8.0
